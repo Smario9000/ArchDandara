@@ -1,0 +1,17 @@
+name: Attach 0.0.2.0 downloads
+on:
+  push:
+    branches: ['downloads/v0.0.2.0']
+    paths: ['.github/workflows/assets.yml']
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: gh release upload v0.0.2.0 ArchDandara0.0.2.0.zip ArchDandara.dll dandara.apworld DandaraAPTracker-0.0.26.zip
+        env:
+          GH_TOKEN: ${{ github.token }}
