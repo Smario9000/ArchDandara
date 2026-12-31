@@ -48,6 +48,7 @@
         <Compile Include="Config\APConfig.cs"/>
         <Compile Include="Config\InstallCheck.cs"/>
         <Compile Include="Config\MLDandaraConfig.cs"/>
+        <Compile Include="Game\CribAltar.cs"/>
         <Compile Include="Game\GameAccess.cs"/>
         <Compile Include="Game\GrantContext.cs"/>
         <Compile Include="Game\AmmoCostService.cs"/>

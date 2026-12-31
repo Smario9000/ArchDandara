@@ -69,6 +69,12 @@ namespace ArchDandara.Patches
                 return false;
             }
 
+            if (CribAltar.Matches(__instance))
+            {
+                CribAltar.Interact();
+                return false;
+            }
+
             string objectName = LocationName.ForPowerupInteractable(__instance);
             string roomName = GameAccess.CurrentRoomName;
             long locationId;

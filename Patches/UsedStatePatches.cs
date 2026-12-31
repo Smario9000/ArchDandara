@@ -34,6 +34,12 @@ namespace ArchDandara.Patches
             if (__instance == null || __instance is WeaponAltar)
                 return;
 
+            if (CribAltar.Matches(__instance))
+            {
+                __result = CribAltar.Used();
+                return;
+            }
+
             string objectName = LocationName.ForPowerupInteractable(__instance);
             string roomName = GameAccess.CurrentRoomName;
             long locationId;
