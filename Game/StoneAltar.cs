@@ -37,6 +37,8 @@ namespace ArchDandara.Game
 
         private bool? lastChecked;
         private float nextPoll;
+        private PowerupInteractable current;
+        private float nextSearch;
 
         internal bool Matches(PowerupInteractable target)
         {
@@ -80,30 +82,59 @@ namespace ArchDandara.Game
             if (!APClient.Connected || !SaveSync.IsGameSaveActive ||
                 !InScene(GameAccess.CurrentScene) || !GameAccess.IsReadyForApItemGrants)
             {
+                current = null;
+                nextSearch = 0;
                 lastChecked = null;
                 return;
             }
             // A saved cutscene may have removed the interaction object entirely.
             if (Input.GetKeyDown(KeyCode.F6)) Interact();
             if (lastChecked.HasValue && Time.unscaledTime < nextPoll) return;
-            nextPoll = Time.unscaledTime + 1f;
+            nextPoll = Time.unscaledTime + 0.25f;
             bool? state = ServerChecked();
-            if (!state.HasValue) { lastChecked = null; return; }
+            if (!state.HasValue) return;
             bool used = state.Value;
-            if (lastChecked == used) return;
+            bool changed = lastChecked != used;
+            if (changed)
+                MLLog.Msg("[StoneAltar] location=" + Id + " used=" + used);
             lastChecked = used;
-            MLLog.Msg("[StoneAltar] location=" + Id + " used=" + used);
-            foreach (PowerupInteractable target in Resources.FindObjectsOfTypeAll(typeof(PowerupInteractable)))
+
+            // Unity can finish scene initialization after the AP state arrives.
+            // Cache only this room's altar and retry discovery if it is recreated.
+            if (current == null || !InScene(current.gameObject.scene.name))
             {
-                if (target == null || !InScene(target.gameObject.scene.name) || !Matches(target)) continue;
-                if (!used)
+                current = null;
+                if (Time.unscaledTime < nextSearch) return;
+                nextSearch = Time.unscaledTime + 2f;
+                foreach (PowerupInteractable target in Resources.FindObjectsOfTypeAll(typeof(PowerupInteractable)))
                 {
-                    target.gameObject.SetActive(true);
-                    target.enabled = true;
+                    if (target == null || !InScene(target.gameObject.scene.name) || !Matches(target)) continue;
+                    current = target;
+                    break;
                 }
-                Animator animator = target.GetComponent<Animator>();
-                if (animator != null) animator.SetBool("On", !used);
+                if (current == null)
+                {
+                    if (changed) MLLog.Msg("[StoneAltar] No matching interactable yet for " + Id + ". Retrying.");
+                    return;
+                }
             }
+
+            // Keep the interaction style, artwork and trigger consistent with IsUsed.
+            // Never change the player's story event or enable a shared room parent.
+            if (!used)
+            {
+                if (!current.gameObject.activeSelf) current.gameObject.SetActive(true);
+                if (!current.enabled) current.enabled = true;
+                foreach (Collider2D trigger in current.GetComponents<Collider2D>())
+                    if (trigger.isTrigger && !trigger.enabled) trigger.enabled = true;
+                SpriteRenderer sprite = current.GetComponent<SpriteRenderer>();
+                if (sprite != null && !sprite.enabled) sprite.enabled = true;
+            }
+            Animator animator = current.GetComponent<Animator>();
+            if (animator == null) return;
+            if (!used && !animator.enabled) animator.enabled = true;
+            if (animator.isActiveAndEnabled && animator.GetBool("On") == used)
+                animator.SetBool("On", !used);
         }
     }
 }

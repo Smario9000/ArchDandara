@@ -13,7 +13,7 @@ using UnityEngine;
 
 [assembly: MelonInfo(typeof(ArchDandara.Core),
     "Dandara Randomizer",
-    "0.1.1-013-hotfix.3",
+    "0.1.1-013-hotfix.4",
     "Smores9000")]
 [assembly: MelonGame(
     "Long Hat House",
