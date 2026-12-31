@@ -414,6 +414,56 @@
             "access_rules": []
           }
         ]
+      },
+      {
+        "name": "Soul - Rose",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 309,
+            "y": 586,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Library (Soul - Rose)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Dolores",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 207,
+            "y": 458,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "House of Sadness (Soul - Dolores)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
       }
     ]
   },
@@ -504,6 +554,31 @@
             ],
             "chest_unopened_img": "images/items/OverWorld_Chest_locked.png",
             "chest_opened_img": "images/items/OverWorld_Chest_Unlocked.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Carlos",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 914,
+            "y": 441,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Hoarders Woods (Soul - Carlos)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
       }
@@ -878,6 +953,31 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Soul - Raider",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1440,
+            "y": 143,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Tower Stairway (Soul - Raider)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
       }
     ]
   },
@@ -949,6 +1049,81 @@
               "jonny_b_missiles,rock_remembrance",
               "logic_blast,rock_remembrance"
             ]
+          }
+        ]
+      },
+      {
+        "name": "Soul - Agenor",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 243,
+            "y": 721,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Great Ruins (Soul - Agenor)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Leandro",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 277,
+            "y": 731,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Great Ruins (Soul - Leandro)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Milton",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 563,
+            "y": 685,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Pleasure Woods (Soul - Milton)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
       }
@@ -1586,6 +1761,106 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Soul - Cecília",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1131,
+            "y": 424,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Euler's Pass (Soul - Cecília)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Herch",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1383,
+            "y": 480,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "A Good Bargain (Soul - Herch)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Duilia",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1300,
+            "y": 331,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Calculus Path (Soul - Duilia)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Rufio",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1572,
+            "y": 680,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Crib of Intention (Soul - Rufio)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
       }
     ]
   },
@@ -1726,8 +2001,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1045,
+            "y": 494,
             "size": 20,
             "shape": "rect"
           }
@@ -1750,8 +2025,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1384,
+            "y": 703,
             "size": 20,
             "shape": "rect"
           }
@@ -1777,8 +2052,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 406,
+            "y": 400,
             "size": 20,
             "shape": "rect"
           }
@@ -1804,8 +2079,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 585,
+            "y": 451,
             "size": 20,
             "shape": "rect"
           }
@@ -1831,8 +2106,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 952,
+            "y": 662,
             "size": 20,
             "shape": "rect"
           }
@@ -1862,8 +2137,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 538,
+            "y": 768,
             "size": 20,
             "shape": "rect"
           }
@@ -1889,8 +2164,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1021,
+            "y": 834,
             "size": 20,
             "shape": "rect"
           }
@@ -1916,8 +2191,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 788,
+            "y": 550,
             "size": 20,
             "shape": "rect"
           }
@@ -1943,8 +2218,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 498,
+            "y": 757,
             "size": 20,
             "shape": "rect"
           }
@@ -1972,8 +2247,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 460,
+            "y": 473,
             "size": 20,
             "shape": "rect"
           }
@@ -2003,8 +2278,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 262,
+            "y": 785,
             "size": 20,
             "shape": "rect"
           }
@@ -2032,8 +2307,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 971,
+            "y": 114,
             "size": 20,
             "shape": "trapezoid"
           }
@@ -2046,6 +2321,56 @@
             "access_rules": [],
             "chest_unopened_img": "images/items/LD_ChestFear_Locked.png",
             "chest_opened_img": "images/items/LD_ChestFear_Unlocked.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Victoria",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 840,
+            "y": 241,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Overcast Hidden Entrance (Soul - Victoria)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Dulce",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 587,
+            "y": 843,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Self Reflection Ways (Soul - Dulce)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
       }
@@ -2061,8 +2386,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1447,
+            "y": 687,
             "size": 20,
             "shape": "rect"
           }
@@ -2103,8 +2428,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1329,
+            "y": 639,
             "size": 20,
             "shape": "rect"
           }
@@ -2130,8 +2455,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1184,
+            "y": 567,
             "size": 20,
             "shape": "rect"
           }
@@ -2157,8 +2482,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 1099,
+            "y": 491,
             "size": 20,
             "shape": "trapezoid"
           }
@@ -2176,6 +2501,31 @@
             "chest_opened_img": "images/items/LD_ChestFear_Unlocked.png"
           }
         ]
+      },
+      {
+        "name": "Soul - Ernesto",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 1157,
+            "y": 568,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Waiter's Room (Soul - Ernesto)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
       }
     ]
   },
@@ -2189,8 +2539,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 181,
+            "y": 655,
             "size": 20,
             "shape": "rect"
           }
@@ -2216,8 +2566,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 212,
+            "y": 727,
             "size": 20,
             "shape": "diamond"
           }
@@ -2228,7 +2578,7 @@
             "short_name": "NPC",
             "item_count": 1,
             "access_rules": [
-              "dlc_storyevent_1"
+              "dlc_storyevent_3"
             ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
@@ -2242,8 +2592,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 324,
+            "y": 641,
             "size": 20,
             "shape": "diamond"
           }
@@ -2254,7 +2604,7 @@
             "short_name": "NPC",
             "item_count": 1,
             "access_rules": [
-              "dlc_storyevent_3"
+              "dlc_storyevent_6"
             ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
@@ -2268,8 +2618,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 259,
+            "y": 654,
             "size": 20,
             "shape": "diamond"
           }
@@ -2292,8 +2642,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 324,
+            "y": 667,
             "size": 20,
             "shape": "diamond"
           }
@@ -2321,8 +2671,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 509,
+            "y": 138,
             "size": 20,
             "shape": "rect"
           }
@@ -2357,8 +2707,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 392,
+            "y": 132,
             "size": 20,
             "shape": "rect"
           }
@@ -2383,8 +2733,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 510,
+            "y": 54,
             "size": 20,
             "shape": "rect"
           }
@@ -2409,8 +2759,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 708,
+            "y": 276,
             "size": 20,
             "shape": "rect"
           }
@@ -2427,6 +2777,56 @@
             "chest_opened_img": "images/items/LD_ChestFear_Unlocked.png"
           }
         ]
+      },
+      {
+        "name": "Soul - Pedro",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 483,
+            "y": 146,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Friendly Gathering (Soul - Pedro)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Olga",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 340,
+            "y": 240,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "The Example (Soul - Olga)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
       }
     ]
   },
@@ -2440,8 +2840,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 320,
+            "y": 563,
             "size": 20,
             "shape": "rect"
           }
@@ -2459,17 +2859,6 @@
             ],
             "chest_unopened_img": "images/items/LD_ChestFear_Locked.png",
             "chest_opened_img": "images/items/LD_ChestFear_Unlocked.png"
-          },
-          {
-            "name": "Pain Sanctuary (NPC 9)",
-            "short_name": "NPC",
-            "item_count": 1,
-            "access_rules": [
-              "displaced_presence,dlc_storyevent_4",
-              "dlc_storyevent_4,stone_creation"
-            ],
-            "chest_unopened_img": "images/items/Lock.png",
-            "chest_opened_img": "images/items/1.png"
           }
         ]
       },
@@ -2480,8 +2869,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 372,
+            "y": 503,
             "size": 20,
             "shape": "diamond"
           }
@@ -2492,7 +2881,7 @@
             "short_name": "NPC",
             "item_count": 1,
             "access_rules": [
-              "dlc_storyevent_1"
+              "dlc_storyevent_4"
             ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
@@ -2502,7 +2891,7 @@
             "short_name": "NPC",
             "item_count": 1,
             "access_rules": [
-              "dlc_storyevent_4"
+              "dlc_storyevent_7"
             ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
@@ -2516,8 +2905,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 342,
+            "y": 503,
             "size": 20,
             "shape": "diamond"
           }
@@ -2534,24 +2923,27 @@
         ]
       },
       {
-        "name": "Master Persistent Flag",
+        "name": "TimeFlag",
         "chest_unopened_img": "images/items/Lock.png",
         "chest_opened_img": "images/items/1.png",
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 273,
+            "y": 563,
             "size": 20,
             "shape": "diamond"
           }
         ],
         "sections": [
           {
-            "name": "Event: Master Persistent Flag",
-            "short_name": "Storyevent",
+            "name": "Pain Sanctuary (NPC 9)",
+            "short_name": "TimeFlag",
             "item_count": 1,
-            "access_rules": [],
+            "access_rules": [
+              "time_flag,displaced_presence",
+              "time_flag,stone_creation"
+            ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
           }
@@ -2564,8 +2956,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 402,
+            "y": 503,
             "size": 20,
             "shape": "diamond"
           }
@@ -2593,8 +2985,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 565,
+            "y": 535,
             "size": 20,
             "shape": "rect"
           }
@@ -2618,7 +3010,7 @@
             "short_name": "NPC",
             "item_count": 1,
             "access_rules": [
-              "dlc_storyevent_2,time_flag"
+              "dlc_storyevent_5,time_flag"
             ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
@@ -2632,8 +3024,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 579,
+            "y": 621,
             "size": 20,
             "shape": "diamond"
           }
@@ -2644,7 +3036,7 @@
             "short_name": "NPC",
             "item_count": 1,
             "access_rules": [
-              "dlc_storyevent_1"
+              "dlc_storyevent_2"
             ],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
@@ -2658,8 +3050,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 579,
+            "y": 652,
             "size": 20,
             "shape": "diamond"
           }
@@ -2682,8 +3074,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 605,
+            "y": 535,
             "size": 20,
             "shape": "diamond"
           }
@@ -2696,6 +3088,31 @@
             "access_rules": [],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
+          }
+        ]
+      },
+      {
+        "name": "Soul - Felipe",
+        "visibility_rules": [
+          "souls_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 535,
+            "y": 535,
+            "size": 16,
+            "shape": "diamond"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Wrecked Nakaturen Bridge (Soul - Felipe)",
+            "short_name": "Soul",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Soul.png",
+            "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
       }
@@ -2711,8 +3128,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 460,
+            "y": 843,
             "size": 20,
             "shape": "rect"
           }
@@ -2743,8 +3160,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 451,
+            "y": 775,
             "size": 20,
             "shape": "trapezoid"
           }
@@ -2765,9 +3182,7 @@
             "name": "The Grand Stage (NPC 1)",
             "short_name": "NPC",
             "item_count": 1,
-            "access_rules": [
-              "dlc_storyevent_1"
-            ],
+            "access_rules": [],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
           },
@@ -2775,9 +3190,7 @@
             "name": "The Grand Stage (NPC 2)",
             "short_name": "NPC",
             "item_count": 1,
-            "access_rules": [
-              "dlc_storyevent_1"
-            ],
+            "access_rules": [],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
           },
@@ -2785,9 +3198,7 @@
             "name": "The Grand Stage (NPC 3)",
             "short_name": "NPC",
             "item_count": 1,
-            "access_rules": [
-              "dlc_storyevent_1"
-            ],
+            "access_rules": [],
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
           },
@@ -2817,8 +3228,8 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 426,
+            "y": 775,
             "size": 20,
             "shape": "diamond"
           }
@@ -4008,9 +4419,9 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
-            "size": 32,
+            "x": 1340,
+            "y": 208,
+            "size": 24,
             "shape": "diamond"
           }
         ],
@@ -4032,9 +4443,9 @@
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
-            "size": 32,
+            "x": 1340,
+            "y": 246,
+            "size": 24,
             "shape": "diamond"
           }
         ],
@@ -4057,21 +4468,21 @@
     "name": "The Salt Is Hesitant",
     "children": [
       {
-        "name": "Ture Ending",
+        "name": "True Ending",
         "chest_unopened_img": "images/items/Lock.png",
         "chest_opened_img": "images/items/1.png",
         "map_locations": [
           {
             "map": "fear_world",
-            "x": 32,
-            "y": 32,
+            "x": 723,
+            "y": 454,
             "size": 32,
             "shape": "diamond"
           }
         ],
         "sections": [
           {
-            "name": "Event: Ture Ending",
+            "name": "Event: True Ending",
             "short_name": "Storyevent",
             "item_count": 1,
             "access_rules": [
@@ -4080,6 +4491,9 @@
             "chest_unopened_img": "images/items/Lock.png",
             "chest_opened_img": "images/items/1.png"
           }
+        ],
+        "visibility_rules": [
+          "setting_goal_true_ending"
         ]
       }
     ]

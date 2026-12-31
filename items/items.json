@@ -751,5 +751,143 @@
     "name": "Buy Upgrade 44 Checked",
     "type": "toggle",
     "codes": "buy_upgrade_44_checked"
+  },
+  {
+    "name": "Soul Checks",
+    "type": "progressive",
+    "codes": "setting_souls",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Soul Checks - Vanilla",
+        "codes": "setting_souls",
+        "img": "images/items/SoulOff.png"
+      },
+      {
+        "name": "Soul Checks - Shuffled",
+        "codes": "setting_souls,souls_enabled",
+        "img": "images/items/Soul.png"
+      }
+    ]
+  },
+  {
+    "name": "Soul of Rose (180 Salt)",
+    "type": "toggle",
+    "codes": "soul_166",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Dolores (180 Salt)",
+    "type": "toggle",
+    "codes": "soul_167",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Agenor (4000 Salt)",
+    "type": "toggle",
+    "codes": "soul_168",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Leandro (900 Salt)",
+    "type": "toggle",
+    "codes": "soul_169",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Milton (180 Salt)",
+    "type": "toggle",
+    "codes": "soul_170",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Carlos (180 Salt)",
+    "type": "toggle",
+    "codes": "soul_171",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Raider (450 Salt)",
+    "type": "toggle",
+    "codes": "soul_172",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Cecília (180 Salt)",
+    "type": "toggle",
+    "codes": "soul_173",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Herch (450 Salt)",
+    "type": "toggle",
+    "codes": "soul_174",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Duilia (450 Salt)",
+    "type": "toggle",
+    "codes": "soul_175",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Rufio (450 Salt)",
+    "type": "toggle",
+    "codes": "soul_176",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Victoria (66 Salt)",
+    "type": "toggle",
+    "codes": "soul_177",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Dulce (66 Salt)",
+    "type": "toggle",
+    "codes": "soul_178",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Pedro (420 Salt)",
+    "type": "toggle",
+    "codes": "soul_179",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Olga (420 Salt)",
+    "type": "toggle",
+    "codes": "soul_180",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Felipe (86 Salt)",
+    "type": "toggle",
+    "codes": "soul_181",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Soul of Ernesto (128 Salt)",
+    "type": "toggle",
+    "codes": "soul_182",
+    "img": "images/items/Soul.png",
+    "disabled_img_mods": "@disabled"
   }
 ]

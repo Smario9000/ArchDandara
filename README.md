@@ -133,3 +133,7 @@ When a new tracker release is published, update `versions.json` with the new pac
 - If AP items do not line up, check that `scripts/ap_mapping.lua` matches the APWorld `Items.py` item order.
 - If locations do not clear, check that AP location names in `scripts/ap_mapping.lua` match `Locations.py`.
 - If settings do not update, confirm the AP slot is a `Dandara` slot and that the APWorld exports slot data.
+
+## Soul checks
+
+The Settings icon turns from gray to color when your slot enables shuffled souls. The map then shows the 17 additional locations.

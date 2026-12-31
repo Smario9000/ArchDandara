@@ -29,6 +29,7 @@ DANDARA_SLOT_DATA = {
 
 local DANDARA_OPTION_KEYS = {
     "goal_type",
+    "soul_checks",
     "death_link",
     "ammo_mana_cost",
     "shop_cost",
@@ -64,12 +65,15 @@ local function set_tracker_item_stage(code, stage)
 end
 
 local function reset_setting_items()
+    set_tracker_item_stage("setting_souls", 0)
     set_tracker_item_stage("setting_goal", 0)
     set_tracker_item_stage("setting_ammo_mana_cost", 0)
     set_tracker_item_stage("setting_shop_cost", 0)
 end
 
 local function sync_slot_settings()
+    local souls = DANDARA_SLOT_DATA.soul_checks
+    set_tracker_item_stage("setting_souls", (souls == true or tonumber(souls) == 1) and 1 or 0)
     local goal_type = tonumber(DANDARA_SLOT_DATA.goal_type) or 0
     set_tracker_item_stage("setting_goal", goal_type == 1 and 1 or 0)
 
@@ -99,10 +103,12 @@ local function is_dandara_slot_data(slot_data)
     return slot_data.player_name ~= nil
         or slot_data.PlayerName ~= nil
         or slot_data.goal_type ~= nil
+        or slot_data.soul_checks ~= nil
         or slot_data.ammo_mana_cost ~= nil
 end
 
 local function sync_slot_data(slot_data)
+    DANDARA_SLOT_DATA.soul_checks = 0
     if type(slot_data) == "table" then
         local game = slot_data.player_game or slot_data.game or slot_data.PlayerGame
         if game ~= nil and game ~= "Dandara" then

@@ -1,19 +1,31 @@
-﻿{
-    "versions":  [
-                     {
-                         "package_version":  "0.0.25",
-                         "download_url":  "https://github.com/Smario9000/ArchDandara/releases/latest/download/DandaraAPTracker.zip",
-                         "sha256":  "47dd268c17365998bde4bacea799b59fc0cffb7a7a8d591bb7c8292a480a4b3d",
-                         "changelog":  [
-                                           "Updated AP item ID mapping to match the current Dandara APWorld raw_items order.",
-                                           "Added Dandara Arrow Damage Upgrade, Dandara Weapon Damage Upgrade, and Salt\u0027s Awareness Upgrade tracking.",
-                                           "Added A Good Bargain (70 Chest) to tracker locations and AP autotracking mappings.",
-                                           "Updated Arrow of Freedom to track 6 copies and added counted tracking for Scarf of Freedom.",
-                                           "Added staged Settings icons for goal, ammo/mana cost, and shop cost from AP slot data.",
-                                           "Added Overworld NPC Check 3 mirror tracking from Temple of Creation (3 NPC).",
-                                           "Fixed locations.json trailing comma, a bad MusicianPowerOn image path, and missing images/items/1.png.",
-                                           "Added PopTracker update metadata through versions_url and versions.json."
-                                       ]
-                     }
-                 ]
+{
+    "versions": [
+        {
+            "package_version": "0.0.26",
+            "download_url": "https://raw.githubusercontent.com/Smario9000/ArchDandara/c2daf504ce7c6e358e6ab11197e6b185d9464c2c/DandaraAPTracker-0.0.26.zip",
+            "sha256": "7a58a0831bc36ba8bc2585981e67539755117677a2b71f68a9c88db45b0236e7",
+            "changelog": [
+                "Placed Fear World markers using the game\u2019s room map. Checks sharing a room use small offsets so you can select each marker.",
+                "True Ending appears at Hidden Bridge only when the Goal setting is True Ending.",
+                "TimeFlag now tracks Pain Sanctuary (NPC 9) separately from the chest. Receiving the item does not clear the flag check.",
+                "Updated Fear World NPC requirements to match the APWorld.",
+                "Added a Settings icon and 17 conditional Salt Ghost markers for soul checks."
+            ]
+        },
+        {
+            "package_version": "0.0.25",
+            "download_url": "https://github.com/Smario9000/ArchDandara/releases/latest/download/DandaraAPTracker.zip",
+            "sha256": "47dd268c17365998bde4bacea799b59fc0cffb7a7a8d591bb7c8292a480a4b3d",
+            "changelog": [
+                "Updated AP item ID mapping to match the current Dandara APWorld raw_items order.",
+                "Added Dandara Arrow Damage Upgrade, Dandara Weapon Damage Upgrade, and Salt's Awareness Upgrade tracking.",
+                "Added A Good Bargain (70 Chest) to tracker locations and AP autotracking mappings.",
+                "Updated Arrow of Freedom to track 6 copies and added counted tracking for Scarf of Freedom.",
+                "Added staged Settings icons for goal, ammo/mana cost, and shop cost from AP slot data.",
+                "Added Overworld NPC Check 3 mirror tracking from Temple of Creation (3 NPC).",
+                "Fixed locations.json trailing comma, a bad MusicianPowerOn image path, and missing images/items/1.png.",
+                "Added PopTracker update metadata through versions_url and versions.json."
+            ]
+        }
+    ]
 }
