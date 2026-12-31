@@ -106,6 +106,10 @@ def gen_create_regions(world):
 	for location in shop_levels:
 		if location[1] in region_map:
 			make_location(world, location[0], location[1], region_map, rule_map)
+	if options.camp_checks:
+		for name, area, reward in camp_locations:
+			check = make_location(world, name, area, region_map, rule_map)
+			check.item_rule = lambda item, own=reward: not item.advancement and not (item.player == player and item.name == own)
 	if options.soul_checks:
 		for name, area, _ in soul_locations:
 			check = make_location(world, name, area, region_map, rule_map)

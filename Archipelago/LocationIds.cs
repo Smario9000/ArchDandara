@@ -145,6 +145,8 @@ namespace ArchDandara.Archipelago
             AddShopLocations(120, "Buy Upgrade ", 44);
             Add(164, "Kill Boss 1");
             Add(165, "Kill Boss 2");
+            for (int i=0;i<CampTravel.Plugin.State.Names.Length;i++)
+                Add(183+i, CampTravel.Plugin.State.Names[i]+" (Camp)");
             foreach (var soul in ArchDandara.Game.Souls.All) Add(soul.Id, soul.Location);
 
             AddRuntimeAlias(56, "AB_Backtrack4HealthFlask");

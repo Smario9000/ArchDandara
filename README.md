@@ -91,6 +91,23 @@ Do not redistribute Dandara game files. Release packages should contain only thi
 
 # Release 0.0.2.0
 
+## Camp checks
+
+Enable either shuffle independently. For all 199 checks, add both options under your existing Dandara section before generating a new seed with Archipelago 0.6.8.
+
+```yaml
+Dandara:
+  camp_checks: true
+  soul_checks: true
+```
+
+Discovering a camp sends a check. Saving, upgrades and outbound travel remain available. Receiving the matching camp unlocks health and potion recovery and lets you travel there, even before visiting, once you have camp teleportation. The destination menu distinguishes visited, locked and received camps.
+
+Eldarian Gates is included. The True Ending route stays unchanged. Both shuffles default to off. Use a fresh save and connect before playing.
+
+## PopTracker 0.0.27
+
+The Settings camp icon and 17 camp markers follow your slot settings. Receiving a destination and discovering the camp are tracked separately. Map positions are approximate.
 ## Soul checks
 
 Set `soul_checks: true` under `Dandara` before generating a new seed with Archipelago 0.6.8. Connect before starting a fresh save. Leaving the option off keeps vanilla drops.
@@ -103,4 +120,4 @@ The Settings soul icon is gray for vanilla and colored for shuffled souls. Soul 
 
 ## Compatibility
 
-Camp travel remains vanilla in regular play. Generation and simulated checks passed. Live gameplay and PopTracker display verification are pending.
+Generation and simulated checks passed. Live gameplay and PopTracker display verification are pending.

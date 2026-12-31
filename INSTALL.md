@@ -146,3 +146,20 @@ If the APWorld does not appear in Archipelago, restart Archipelago after copying
 ## Optional shuffle and tracker
 
 Use Archipelago 0.6.8. Add `soul_checks: true` under `Dandara` before generation to shuffle souls. Copy the ZIP inside PopTracker to your PopTracker packs folder. Remove older copies of the same pack. Connect before starting a fresh save.
+## Camp checks
+
+Enable either shuffle independently. For all 199 checks, add both options under your existing Dandara section before generating a new seed with Archipelago 0.6.8.
+
+```yaml
+Dandara:
+  camp_checks: true
+  soul_checks: true
+```
+
+Discovering a camp sends a check. Saving, upgrades and outbound travel remain available. Receiving the matching camp unlocks health and potion recovery and lets you travel there, even before visiting, once you have camp teleportation. The destination menu distinguishes visited, locked and received camps.
+
+Eldarian Gates is included. The True Ending route stays unchanged. Both shuffles default to off. Use a fresh save and connect before playing.
+
+## PopTracker 0.0.27
+
+The Settings camp icon and 17 camp markers follow your slot settings. Receiving a destination and discovering the camp are tracked separately. Map positions are approximate.

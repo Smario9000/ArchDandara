@@ -160,6 +160,10 @@ namespace ArchDandara.Archipelago
                 if (result is LoginSuccessful)
                 {
                     LoginSuccessful success = result as LoginSuccessful;
+                    object campOption;
+                    CampTravel.Plugin.Enabled = success != null && success.SlotData != null &&
+                        success.SlotData.TryGetValue("camp_checks", out campOption) &&
+                        (Convert.ToString(campOption) == "1" || String.Equals(Convert.ToString(campOption),"true",StringComparison.OrdinalIgnoreCase));
                     object soulOption;
                     Souls.Enabled = success != null && success.SlotData != null &&
                         success.SlotData.TryGetValue("soul_checks", out soulOption) &&

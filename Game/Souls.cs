@@ -37,7 +37,7 @@ namespace ArchDandara.Game
             new Souls(181, "AFEAR_M_Explorer4", "Salt Ghost Fear M Area Medium", "Wrecked Nakaturen Bridge (Soul - Felipe)", "Soul of Felipe (86 Salt)", 86),
             new Souls(182, "AFEAR_T_6", "Salt Ghost Fear T Area Medium", "Waiter's Room (Soul - Ernesto)", "Soul of Ernesto (128 Salt)", 128),
         };
-        internal static bool Valid(long id) { return All.Any(s => s.Id == id); }
+        internal static bool Valid(long id) { return (id>=183 && id<=199) || All.Any(s => s.Id == id); }
         internal static bool Intercept(MoneyDrop drop)
         {
             if (!Enabled || !drop || !SaveSync.IsGameSaveActive || !APSaveProfileService.HasActiveProfile) return false;
@@ -60,19 +60,20 @@ namespace ArchDandara.Game
         // Persist each discovery until the server reports it checked, even across reconnects.
         internal static void Flush()
         {
-            if (!Enabled || Pending.Count==0 || !APClient.Connected || !SaveSync.IsGameSaveActive ||
+            if ((!Enabled && !CampTravel.Plugin.Enabled) || Pending.Count==0 || !APClient.Connected || !SaveSync.IsGameSaveActive ||
                 !APSaveProfileService.HasActiveProfile || Time.realtimeSinceStartup < nextRetry) return;
             nextRetry=Time.realtimeSinceStartup+5f;
             var session=APClient.Session;
             if (session==null || session.Locations==null) return;
             foreach (long id in Pending.ToArray())
             {
+                if (id>=183 ? !CampTravel.Plugin.Enabled : !Enabled) continue;
                 if (session.Locations.AllLocationsChecked.Contains(id))
                 {
                     SaveSync.MarkCheckedLocation(id);
                     Pending.Remove(id);
                     SaveSync.Save();
-                    MLLog.Msg("[Soul] Confirmed " + id);
+                    MLLog.Msg("[AP] Confirmed " + id);
                 }
                 else if (!APClient.SendLocation(id)) break;
             }

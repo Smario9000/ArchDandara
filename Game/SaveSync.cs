@@ -33,6 +33,7 @@ namespace ArchDandara.Game
         {
             CheckedLocations.Clear();
             Souls.Pending.Clear();
+            CampTravel.Plugin.Reset();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -48,6 +49,7 @@ namespace ArchDandara.Game
         {
             CheckedLocations.Clear();
             Souls.Pending.Clear();
+            CampTravel.Plugin.Reset();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -74,6 +76,7 @@ namespace ArchDandara.Game
             HasActiveGameSave = true;
             CheckedLocations.Clear();
             Souls.Pending.Clear();
+            CampTravel.Plugin.Reset();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -101,6 +104,7 @@ namespace ArchDandara.Game
             HasActiveGameSave = true;
             CheckedLocations.Clear();
             Souls.Pending.Clear();
+            CampTravel.Plugin.Reset();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();

@@ -38,6 +38,7 @@ namespace ArchDandara
             // small and self-contained so startup failures identify the broken feature quickly.
             HarmonyInstance = new HarmonyLib.Harmony("ArchDandara.Patches");
             HarmonyInstance.PatchAll();
+            new CampTravel.Plugin().InstallHooks();
 
             // AP tables and save state initialize before the player connects. The actual network
             // session stays idle until F3 or the menu Connect button starts APClient.
@@ -78,6 +79,7 @@ namespace ArchDandara
         {
             EndingMenu.Draw();
             SessionHooks.Draw();
+            CampTravel.Plugin.Draw();
         }
 
         public override void OnApplicationQuit()

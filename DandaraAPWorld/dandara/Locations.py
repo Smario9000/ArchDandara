@@ -270,10 +270,99 @@ soul_locations = [
     ]
 ]
 
+camp_locations = [
+    [
+        "The Village Center (Camp)",
+        "Village of Artists",
+        "Camp - The Village Center"
+    ],
+    [
+        "Creation Meadow (Camp)",
+        "Crib of Creation",
+        "Camp - Creation Meadow"
+    ],
+    [
+        "Dream Lands (Camp)",
+        "Dream Lands",
+        "Camp - Dream Lands"
+    ],
+    [
+        "Village Outskirts (Camp)",
+        "Primal Woods",
+        "Camp - Village Outskirts"
+    ],
+    [
+        "Writer Approach (Camp)",
+        "Remembrance Desert",
+        "Camp - Writer Approach"
+    ],
+    [
+        "Desert Camp (Camp)",
+        "Remembrance Desert",
+        "Camp - Desert Camp"
+    ],
+    [
+        "Reasoning Lock (Camp)",
+        "Intention Capital",
+        "Camp - Reasoning Lock"
+    ],
+    [
+        "The Breach in the Wall (Camp)",
+        "Golden Fortress",
+        "Camp - The Breach in the Wall"
+    ],
+    [
+        "Guardhouse (Camp)",
+        "Golden Fortress",
+        "Camp - Guardhouse"
+    ],
+    [
+        "Eldarian Gates (Camp)",
+        "Golden Fortress",
+        "Camp - Eldarian Gates"
+    ],
+    [
+        "Capital Outskirts (Camp)",
+        "The Colossal Bridge",
+        "Camp - Capital Outskirts"
+    ],
+    [
+        "The Golden Breach (Camp)",
+        "Hidden Realms",
+        "Camp - The Golden Breach"
+    ],
+    [
+        "Hidden Bridge (Camp)",
+        "Hidden Bridge",
+        "Camp - Hidden Bridge"
+    ],
+    [
+        "The Masquerade Welcome (Camp)",
+        "The Masquerade Ball",
+        "Camp - The Masquerade Welcome"
+    ],
+    [
+        "Ateles' Study (Camp)",
+        "The Pioneer Facility",
+        "Camp - Ateles' Study"
+    ],
+    [
+        "Ticket Office (Camp)",
+        "Ephemeral Station",
+        "Camp - Ticket Office"
+    ],
+    [
+        "Passage of The Exiled (Camp)",
+        "Exile of Contemplations",
+        "Camp - Passage of The Exiled"
+    ]
+]
+
 location_dict = [
 	*[items[0] for items in overworld_chest],
 	*[items[0] for items in fearworld_chest],
 	*[items[0] for items in shop_levels],
 	*[items[0] for items in boss_locations],
-	*[row[0] for row in soul_locations]
+	*[row[0] for row in soul_locations],
+	*[row[0] for row in camp_locations]
 ]

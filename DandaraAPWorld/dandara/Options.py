@@ -9,6 +9,10 @@ from .Locations import *
 
 # File is Auto-generated, see: [https://github.com/SWCreeperKing/ApWorldFactories/tree/master/ApWorldFactories/Games]
 
+class CampChecks(Toggle):
+	"""Shuffle camp destinations and recovery. Saving and upgrades remain available."""
+	display_name = "Camp Checks"
+
 class SoulChecks(Toggle):
 	"""Shuffle Salt Ghost rewards. Destroying a soul sends its location instead of paying salt immediately."""
 	display_name = "Soul Checks"
@@ -281,6 +285,7 @@ class DandaraOptions(PerGameCommonOptions):
 	# Every field here can appear in generated Dandara.yaml. If a new option affects runtime,
 	# also export it in __init__.py fill_slot_data and read it in APSlotSettings.
 	goal_type: GoalType
+	camp_checks: CampChecks
 	soul_checks: SoulChecks
 	death_link: DeathLink
 	ammo_mana_cost: AmmoManaCost

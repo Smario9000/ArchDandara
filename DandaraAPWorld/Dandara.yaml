@@ -65,6 +65,7 @@ Dandara:
     full: 50
     minimal: 0
 
+  camp_checks: false
   soul_checks: false
 
   goal_type:

@@ -18,6 +18,8 @@ namespace ArchDandara.Game
 
             // Handle non-StoryEvent items first. These change mod state or money directly and
             // should not fall through into the generic StoryEvent table.
+            if (CampTravel.Plugin.State.Grant(itemName)) return true;
+
             if (TryGrantBossRoomKey(itemName))
                 return true;
 
