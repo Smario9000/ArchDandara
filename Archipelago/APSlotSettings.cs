@@ -69,7 +69,7 @@ namespace ArchDandara.Archipelago
             if (GoalTypeMode == 1)
                 return storyEvent == StoryEvent.DLCF_FearEnded;
 
-            return storyEvent == StoryEvent.FinalBoss_Kill;
+            return GoalTypeMode == 0 && storyEvent == StoryEvent.Ended;
         }
 
         public static Color ShopReceivedColor

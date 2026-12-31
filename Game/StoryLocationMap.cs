@@ -17,14 +17,6 @@ namespace ArchDandara.Game
             if (!TryGetLocationNames(storyEvent, out locationNames))
                 return false;
 
-            if (locationNames == null || locationNames.Length == 0)
-            {
-                TrySendGoal(storyEvent);
-                MLLog.Msg("[StoryLocationMap] Saw AP goal story event with no sendable AP location yet: " +
-                                storyEvent);
-                return true;
-            }
-
             for (int i = 0; i < locationNames.Length; i++)
             {
                 string locationName = locationNames[i];
@@ -38,7 +30,6 @@ namespace ArchDandara.Game
                 APLocationSender.TrySend(locationId, "StoryEvent:" + storyEvent + "=>" + locationName);
             }
 
-            TrySendGoal(storyEvent);
             return true;
         }
 
@@ -69,8 +60,8 @@ namespace ArchDandara.Game
                 case StoryEvent.PU_Stone_Creation:
                     locationNames = new[] { "Temple of Creation (3 NPC)" };
                     return true;
-                case StoryEvent.FinalBoss_Kill:
-                case StoryEvent.Boss_Kill_6:
+                // Boss_Kill_6 is phase one. Ended follows the last blast.
+                case StoryEvent.Ended:
                     locationNames = new[] { "Kill Eldar" };
                     return true;
                 case StoryEvent.D_DLCF_MastersIntroduction:
@@ -109,14 +100,6 @@ namespace ArchDandara.Game
                     locationNames = null;
                     return false;
             }
-        }
-
-        private static void TrySendGoal(StoryEvent storyEvent)
-        {
-            if (!APSlotSettings.IsGoalStoryEvent(storyEvent))
-                return;
-
-            APClient.SendGoalAchieved("StoryEvent:" + storyEvent);
         }
     }
 }

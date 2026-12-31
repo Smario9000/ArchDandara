@@ -61,7 +61,10 @@ namespace ArchDandara.Patches
             if (!__result)
                 return;
 
-            if (StoryLocationMap.TrySendStoryLocation(eventID, GameAccess.CurrentScene))
+            bool mapped = StoryLocationMap.TrySendStoryLocation(eventID, GameAccess.CurrentScene);
+            if (ArchDandara.Archipelago.APSlotSettings.IsGoalStoryEvent(eventID))
+                EndingMenu.Complete(eventID);
+            if (mapped)
                 return;
 
             if (SpecialNpcChecks.TrySendCreationStoneStoryEvent(eventID))

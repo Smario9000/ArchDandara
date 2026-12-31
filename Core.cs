@@ -13,7 +13,7 @@ using UnityEngine;
 
 [assembly: MelonInfo(typeof(ArchDandara.Core),
     "Dandara Randomizer",
-    "0.1.1-013-hotfix.4",
+    "0.1.1-013-hotfix.5",
     "Smores9000")]
 [assembly: MelonGame(
     "Long Hat House",
@@ -54,7 +54,8 @@ namespace ArchDandara
         public override void OnUpdate()
         {
             EnableBackgroundUpdate();
-            HandleKeybinds();
+            EndingMenu.Update();
+            if (!EndingMenu.Active) HandleKeybinds();
             // Frame polling only advances lightweight state machines. Network login and other
             // expensive work is done on background threads or in queued services.
             APClient.UpdateConnectionStatus();
@@ -69,6 +70,11 @@ namespace ArchDandara
             AmmoCostService.Update();
             MainMenuArchipelagoBrandingService.Update();
             MainMenuArchipelagoSettingsService.Update();
+        }
+
+        public override void OnGUI()
+        {
+            EndingMenu.Draw();
         }
 
         public override void OnApplicationQuit()

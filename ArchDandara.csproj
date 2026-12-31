@@ -49,6 +49,7 @@
         <Compile Include="Config\InstallCheck.cs"/>
         <Compile Include="Config\MLDandaraConfig.cs"/>
         <Compile Include="Game\StoneAltar.cs"/>
+        <Compile Include="Game\EndingMenu.cs"/>
         <Compile Include="Game\GameAccess.cs"/>
         <Compile Include="Game\GrantContext.cs"/>
         <Compile Include="Game\AmmoCostService.cs"/>

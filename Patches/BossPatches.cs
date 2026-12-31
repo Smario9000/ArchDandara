@@ -41,29 +41,11 @@ namespace ArchDandara.Patches
             MLLog.Msg("[Patch][Boss] AI_Boss_General.FinishEverything bossStoryEvent=" + bossStoryEvent +
                             " scene=" + GameAccess.CurrentScene);
 
-            FinalBossGoalFallback.TrySendFromFinishedBoss(bossStoryEvent, "AI_Boss_General.FinishEverything");
-
             if (ItemIds.IsVanillaStoryRewardBlocked(bossStoryEvent))
                 return;
 
             StoryLocationMap.TrySendStoryLocation(bossStoryEvent, GameAccess.CurrentScene);
         }
 
-    }
-
-    internal static class FinalBossGoalFallback
-    {
-        public static void TrySendFromFinishedBoss(StoryEvent storyEvent, string source)
-        {
-            if (GameAccess.CurrentScene != "AF_Boss" || storyEvent != StoryEvent.Boss_Kill_6)
-                return;
-
-            MLLog.Msg("[Patch][Boss] AF_Boss Eldar final phase finished from " + source +
-                            " | storyEvent=" + storyEvent);
-            StoryLocationMap.TrySendStoryLocation(storyEvent, GameAccess.CurrentScene);
-
-            if (ArchDandara.Archipelago.APSlotSettings.IsFinalBossGoal)
-                ArchDandara.Archipelago.APClient.SendGoalAchieved(source + "|AF_Boss|Boss_Kill_6");
-        }
     }
 }
