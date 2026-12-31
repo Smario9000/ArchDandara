@@ -12,6 +12,85 @@ namespace ArchDandara.Game
         private static bool Prefix() { return !EndingMenu.Active; }
     }
 
+    [HarmonyPatch(typeof(CreditsRoll), "Start")]
+    internal static class CreditsStartPatch
+    {
+        private static void Prefix() { EndingRecovery.Credits(); }
+    }
+
+    internal static class EndingRecovery
+    {
+        private static object fightSession;
+        private static bool secondPhase;
+        private static float expires;
+
+        internal static void ObserveBoss(StoryEvent kill)
+        {
+            if (GameAccess.CurrentScene != "AF_Boss" || !APClient.Connected) return;
+            if (kill == StoryEvent.Boss_Kill_6)
+            {
+                fightSession = APClient.Session;
+                secondPhase = false;
+            }
+            else if (kill == StoryEvent.None && fightSession != null &&
+                     object.ReferenceEquals(fightSession, APClient.Session))
+            {
+                secondPhase = true;
+                expires = Time.unscaledTime + 300f;
+            }
+        }
+
+        internal static void Credits()
+        {
+            // Only a credits transition following the Eldar sequence can substitute
+            // for a missing Ended event. Never count the title-screen credits.
+            bool eligible = secondPhase && Time.unscaledTime <= expires &&
+                fightSession != null && object.ReferenceEquals(fightSession, APClient.Session) &&
+                SaveSync.IsGameSaveActive && GameAccess.CurrentScene == "AF_Boss";
+            fightSession = null;
+            secondPhase = false;
+            if (eligible) Report(StoryEvent.Ended, "Eldar credits");
+        }
+
+        internal static void RepeatedEnding(StoryEvent ending)
+        {
+            if (ending == StoryEvent.Ended && GameAccess.CurrentScene != "AF_Boss") return;
+            if (HasFlag(ending)) Report(ending, "repeat ending");
+        }
+
+        private static bool HasFlag(StoryEvent ending)
+        {
+            var story = GameAccess.StoryManager;
+            return story != null && story.GetEvent(ending);
+        }
+
+        internal static void FromSave()
+        {
+            if (!APClient.Connected || !APSaveProfileService.HasActiveProfile ||
+                !GameAccess.IsReadyForApItemGrants)
+            {
+                MLLog.Warning("[Ending] Connect and load your AP save before pressing F7.");
+                return;
+            }
+            StoryEvent ending = APSlotSettings.IsFinalBossGoal ? StoryEvent.Ended : StoryEvent.DLCF_FearEnded;
+            if (!HasFlag(ending))
+            {
+                MLLog.Warning("[Ending] Save does not contain " + ending + ". No goal sent.");
+                return;
+            }
+            Report(ending, "F7 saved ending");
+        }
+
+        private static void Report(StoryEvent ending, string source)
+        {
+            if (!APClient.Connected || GrantContext.IsArchipelagoGrant ||
+                !APSlotSettings.IsGoalStoryEvent(ending)) return;
+            MLLog.Msg("[Ending] " + source + " | " + ending);
+            StoryLocationMap.TrySendStoryLocation(ending, GameAccess.CurrentScene);
+            EndingMenu.Complete(ending);
+        }
+    }
+
     internal static class EndingMenu
     {
         private enum Step { None, Release, Collect }
@@ -38,6 +117,9 @@ namespace ArchDandara.Game
         {
             if (Active || !APClient.SendGoalAchieved("StoryEvent:" + ending)) return;
             session = APClient.Session;
+            var room = APClient.Session == null ? null : APClient.Session.RoomState;
+            if (room != null)
+                MLLog.Msg("[Ending] Release=" + room.ReleasePermissions + " Collect=" + room.CollectPermissions);
             var first = Manual(Step.Release) ? Step.Release :
                 Manual(Step.Collect) ? Step.Collect : Step.None;
             if (first == Step.None) { session = null; return; }

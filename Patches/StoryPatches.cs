@@ -59,7 +59,12 @@ namespace ArchDandara.Patches
                 return;
 
             if (!__result)
+            {
+                // UnlockEvent returns false when the story flag was already saved.
+                if (eventID == StoryEvent.Ended || eventID == StoryEvent.DLCF_FearEnded)
+                    EndingRecovery.RepeatedEnding(eventID);
                 return;
+            }
 
             bool mapped = StoryLocationMap.TrySendStoryLocation(eventID, GameAccess.CurrentScene);
             if (ArchDandara.Archipelago.APSlotSettings.IsGoalStoryEvent(eventID))

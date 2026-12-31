@@ -22,6 +22,7 @@ namespace ArchDandara.Patches
             MLLog.Msg("[Patch][Boss] BossHealthContainer.Die killEvent=" + killEvent + " scene=" +
                             GameAccess.CurrentScene);
 
+            EndingRecovery.ObserveBoss(killEvent);
             if (ItemIds.IsVanillaStoryRewardBlocked(killEvent))
                 return;
 

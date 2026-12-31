@@ -13,7 +13,7 @@ using UnityEngine;
 
 [assembly: MelonInfo(typeof(ArchDandara.Core),
     "Dandara Randomizer",
-    "0.1.1-013-hotfix.5",
+    "0.1.1-013-hotfix.6",
     "Smores9000")]
 [assembly: MelonGame(
     "Long Hat House",
@@ -85,6 +85,12 @@ namespace ArchDandara
 
         private static void HandleKeybinds()
         {
+            if (Input.GetKeyDown(KeyCode.F7))
+            {
+                EndingRecovery.FromSave();
+                return;
+            }
+
             if (Input.GetKeyDown(KeyCode.F1))
             {
                 if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift))
@@ -125,7 +131,7 @@ namespace ArchDandara
 
         private static void PrintKeybinds()
         {
-            MLLog.Msg("[Keybinds] F1 reload AP config | F2 print config | F3 connect | F4 reconnect | F5 disconnect");
+            MLLog.Msg("[Keybinds] F1 reload AP config | F2 print config | F3 connect | F4 reconnect | F5 disconnect | F7 report saved ending");
         }
 
         private static void EnableBackgroundUpdate()
