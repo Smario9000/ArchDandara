@@ -39,6 +39,8 @@ class Dandara(World):
 			# passthrough here keeps tracker/test generation aligned with normal yaml generation.
 			if "Dandara" not in self.multiworld.re_gen_passthrough: return
 			passthrough = self.multiworld.re_gen_passthrough["Dandara"]
+			if "soul_checks" in passthrough:
+				options.soul_checks = SoulChecks(passthrough["soul_checks"])
 			if "goal_type" in passthrough:
 				options.goal_type = GoalType(passthrough["goal_type"])
 			
@@ -77,6 +79,7 @@ class Dandara(World):
 		slot_data = {
 			"player_name": self.player_name,
 			"goal_type": int(options.goal_type.value),
+			"soul_checks": int(options.soul_checks.value),
 			"death_link": int(options.death_link.value),
 			"ammo_mana_cost": int(options.ammo_mana_cost.value),
 			"shop_cost": int(options.shop_cost.value),

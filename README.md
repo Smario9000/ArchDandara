@@ -16,8 +16,8 @@ The release package includes:
 - required mod dependency DLLs
 - `UserData/ArchDandaraData/Tools/ArchipelagoWssBridge.exe`
 - bridge dependency DLLs
-- `ArchDandara.apworld`
-- the APWorld source folder
+- `dandara.apworld`
+- the PopTracker pack and example YAML
 - `TrialsOfArchipelagoTitle.png`
 - `INSTALL.md`
 
@@ -30,7 +30,7 @@ Short version:
 1. Install MelonLoader for Dandara.
 2. Copy the release `Mods` files into your Dandara `Mods` folder.
 3. Copy the release `UserData` files into your Dandara folder.
-4. Install `ArchDandara.apworld` into Archipelago's custom worlds folder.
+4. Install `dandara.apworld` into Archipelago's custom worlds folder.
 5. Generate a Dandara seed.
 6. Edit `APDandaraConfig.cfg` or use the in-game ArchSetting menu.
 7. Press `F3` in game to connect.
@@ -88,3 +88,19 @@ The mod checks for required files on startup and logs clear missing-file message
 This project depends on Dandara, MelonLoader, Archipelago.MultiClient.Net, websocket-sharp, Newtonsoft.Json, and HarmonyX. Those projects keep their own licenses.
 
 Do not redistribute Dandara game files. Release packages should contain only this mod, its redistributable dependencies, the APWorld, the bridge helper, and project assets.
+
+# Release 0.0.2.0
+
+## Soul checks
+
+Set `soul_checks: true` under `Dandara` before generating a new seed with Archipelago 0.6.8. Connect before starting a fresh save. Leaving the option off keeps vanilla drops.
+
+The shuffle adds 17 Salt Ghost locations across the Overworld (11) and Fear World (6). Each ghost sends a check. Receiving its useful item grants the base salt reward. Progression items stay out of these locations.
+
+## PopTracker 0.0.26
+
+The Settings soul icon is gray for vanilla and colored for shuffled souls. Soul markers follow that setting. Fear World markers now follow room positions. True Ending appears only for that goal, and Pain Sanctuary’s TimeFlag tracks separately from its chest.
+
+## Compatibility
+
+Camp travel remains vanilla in regular play. Generation and simulated checks passed. Live gameplay and PopTracker display verification are pending.

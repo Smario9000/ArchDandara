@@ -60,6 +60,7 @@
         <Compile Include="Game\InteractionGateService.cs"/>
         <Compile Include="Game\ItemGrantService.cs"/>
         <Compile Include="Game\ItemIds.cs"/>
+        <Compile Include="Game\Souls.cs"/>
         <Compile Include="Game\JonnyBMissileFallbackService.cs"/>
         <Compile Include="Game\MainMenuArchipelagoBrandingService.cs"/>
         <Compile Include="Game\MainMenuArchipelagoSettingsService.cs"/>

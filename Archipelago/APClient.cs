@@ -160,6 +160,10 @@ namespace ArchDandara.Archipelago
                 if (result is LoginSuccessful)
                 {
                     LoginSuccessful success = result as LoginSuccessful;
+                    object soulOption;
+                    Souls.Enabled = success != null && success.SlotData != null &&
+                        success.SlotData.TryGetValue("soul_checks", out soulOption) &&
+                        (Convert.ToString(soulOption) == "1" || String.Equals(Convert.ToString(soulOption),"true",StringComparison.OrdinalIgnoreCase));
                     Connected = true;
                     GoalAchievedSent = false;
                     DequeuedItemIndex = 0;

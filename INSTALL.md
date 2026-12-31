@@ -68,7 +68,7 @@ The bridge is used automatically when connecting to hosted `archipelago.gg` room
 Copy:
 
 ```text
-ArchDandara.apworld
+dandara.apworld
 ```
 
 into Archipelago's custom worlds folder. Common locations are:
@@ -141,4 +141,8 @@ Dandara/UserData/ArchDandaraData/Tools/ArchipelagoWssBridge.exe
 Dandara/UserData/ArchDandaraData/Tools/websocket-sharp.dll
 ```
 
-If the APWorld does not appear in Archipelago, restart Archipelago after copying `ArchDandara.apworld`.
+If the APWorld does not appear in Archipelago, restart Archipelago after copying `dandara.apworld`.
+
+## Optional shuffle and tracker
+
+Use Archipelago 0.6.8. Add `soul_checks: true` under `Dandara` before generation to shuffle souls. Copy the ZIP inside PopTracker to your PopTracker packs folder. Remove older copies of the same pack. Connect before starting a fresh save.

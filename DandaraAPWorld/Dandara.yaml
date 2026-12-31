@@ -65,6 +65,8 @@ Dandara:
     full: 50
     minimal: 0
 
+  soul_checks: false
+
   goal_type:
     # Which Boss to defeat as goal
     final_boss: 10

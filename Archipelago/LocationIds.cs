@@ -145,6 +145,7 @@ namespace ArchDandara.Archipelago
             AddShopLocations(120, "Buy Upgrade ", 44);
             Add(164, "Kill Boss 1");
             Add(165, "Kill Boss 2");
+            foreach (var soul in ArchDandara.Game.Souls.All) Add(soul.Id, soul.Location);
 
             AddRuntimeAlias(56, "AB_Backtrack4HealthFlask");
             AddRuntimeAlias(56, "ChestDandaraArrow#AB_Backtrack4HealthFlask#PU_DandaraArrow");

@@ -95,7 +95,8 @@ item_table = {
 	**{item: ItemClassification.useful for item in five_chance_useful_items},
 	**{item: ItemClassification.useful for item in upgrade_items},
 	**{item: ItemClassification.filler for item in filler_items},
-	"Salt": ItemClassification.filler
+	"Salt": ItemClassification.filler,
+	**{row[2]: ItemClassification.useful for row in soul_locations}
 }
 
 raw_items = [item for item, classification in item_table.items()]
@@ -106,6 +107,8 @@ def gen_create_items(world):
 	dynamic_upgrades = get_dynamic_upgrade_counts(options)
 	progression_counts = get_progression_item_counts(options)
 	useful_counts = get_useful_item_counts()
+	if options.soul_checks:
+		useful_counts.update({row[2]: 1 for row in soul_locations})
 	duplicate_extra_count = get_duplicate_extra_count(options)
 	# Every non-filler item reduces location_count. Whatever remains after progression,
 	# useful, dynamic upgrades, and fixed filler is filled with generic Salt.

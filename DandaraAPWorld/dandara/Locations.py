@@ -182,9 +182,98 @@ boss_locations = [
 	["Kill Boss 2", "Remembrance Desert"]
 ]
 
+soul_locations = [
+    [
+        "Library (Soul - Rose)",
+        "Village of Artists",
+        "Soul of Rose (180 Salt)"
+    ],
+    [
+        "House of Sadness (Soul - Dolores)",
+        "Village of Artists",
+        "Soul of Dolores (180 Salt)"
+    ],
+    [
+        "Great Ruins (Soul - Agenor)",
+        "Crib of Creation",
+        "Soul of Agenor (4000 Salt)"
+    ],
+    [
+        "Great Ruins (Soul - Leandro)",
+        "Crib of Creation",
+        "Soul of Leandro (900 Salt)"
+    ],
+    [
+        "Pleasure Woods (Soul - Milton)",
+        "Crib of Creation",
+        "Soul of Milton (180 Salt)"
+    ],
+    [
+        "Hoarders Woods (Soul - Carlos)",
+        "Primal Woods",
+        "Soul of Carlos (180 Salt)"
+    ],
+    [
+        "Tower Stairway (Soul - Raider)",
+        "Remembrance Desert",
+        "Soul of Raider (450 Salt)"
+    ],
+    [
+        "Euler's Pass (Soul - Cecília)",
+        "Intention Capital",
+        "Soul of Cecília (180 Salt)"
+    ],
+    [
+        "A Good Bargain (Soul - Herch)",
+        "Intention Capital",
+        "Soul of Herch (450 Salt)"
+    ],
+    [
+        "Calculus Path (Soul - Duilia)",
+        "Intention Capital",
+        "Soul of Duilia (450 Salt)"
+    ],
+    [
+        "Crib of Intention (Soul - Rufio)",
+        "Intention Capital",
+        "Soul of Rufio (450 Salt)"
+    ],
+    [
+        "Overcast Hidden Entrance (Soul - Victoria)",
+        "Hidden Realms",
+        "Soul of Victoria (66 Salt)"
+    ],
+    [
+        "Self Reflection Ways (Soul - Dulce)",
+        "Hidden Realms",
+        "Soul of Dulce (66 Salt)"
+    ],
+    [
+        "Friendly Gathering (Soul - Pedro)",
+        "The Masquerade Ball",
+        "Soul of Pedro (420 Salt)"
+    ],
+    [
+        "The Example (Soul - Olga)",
+        "The Masquerade Ball",
+        "Soul of Olga (420 Salt)"
+    ],
+    [
+        "Wrecked Nakaturen Bridge (Soul - Felipe)",
+        "The Pioneer Facility",
+        "Soul of Felipe (86 Salt)"
+    ],
+    [
+        "Waiter's Room (Soul - Ernesto)",
+        "Ephemeral Station",
+        "Soul of Ernesto (128 Salt)"
+    ]
+]
+
 location_dict = [
 	*[items[0] for items in overworld_chest],
 	*[items[0] for items in fearworld_chest],
 	*[items[0] for items in shop_levels],
-	*[items[0] for items in boss_locations]
+	*[items[0] for items in boss_locations],
+	*[row[0] for row in soul_locations]
 ]

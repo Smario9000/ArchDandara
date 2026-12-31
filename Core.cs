@@ -13,7 +13,7 @@ using UnityEngine;
 
 [assembly: MelonInfo(typeof(ArchDandara.Core),
     "Dandara Randomizer",
-    "1.1.14",
+    "0.0.2+0",
     "Smores9000")]
 [assembly: MelonGame(
     "Long Hat House",
@@ -61,6 +61,7 @@ namespace ArchDandara
             // expensive work is done on background threads or in queued services.
             APClient.UpdateConnectionStatus();
             APClient.PollReceivedItems();
+            Souls.Flush();
             APItemReceiver.ProcessQueue();
             HudRefreshService.Update();
             SpecialNpcService.Update();

@@ -20,6 +20,7 @@ namespace ArchDandara.Game
         {
             StoryEventByItemName.Clear();
             MoneyByItemName.Clear();
+            foreach (var soul in Souls.All) MoneyByItemName[soul.Item] = soul.Amount;
 
             StoryEventByItemName["FearKey"] = StoryEvent.DLCF_EntranceAccessUnlocked;
             StoryEventByItemName["FreeNara"] = StoryEvent.DLCF_FreedNara;

@@ -96,7 +96,9 @@ namespace ArchDandara.Game
 
         private static int CalculateReceivedApSalt()
         {
-            return GetReceivedSalt("Pleas of the Salt Fear") +
+            int souls = 0;
+            foreach (var soul in Souls.All) souls += GetReceivedSalt(soul.Item);
+            return souls + GetReceivedSalt("Pleas of the Salt Fear") +
                    GetReceivedSalt("Pleas of the Salt") +
                    GetReceivedSalt("Salt") +
                    GetReceivedSalt("Salt 100") +

@@ -208,6 +208,7 @@ namespace ArchDandara.Archipelago
             if (amount <= 0)
                 return amount;
 
+            if (itemName != null && itemName.StartsWith("Soul of ", System.StringComparison.Ordinal)) return amount;
             // AP salt item scaling is separate from world drop scaling. This prevents local drop
             // multipliers from changing item values sent by other players.
             float multiplier = itemName == "Pleas of the Salt Fear" ? ApFearSaltMultiplier : ApSaltMultiplier;

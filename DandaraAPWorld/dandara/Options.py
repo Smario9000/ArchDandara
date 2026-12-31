@@ -9,6 +9,11 @@ from .Locations import *
 
 # File is Auto-generated, see: [https://github.com/SWCreeperKing/ApWorldFactories/tree/master/ApWorldFactories/Games]
 
+class SoulChecks(Toggle):
+	"""Shuffle Salt Ghost rewards. Destroying a soul sends its location instead of paying salt immediately."""
+	display_name = "Soul Checks"
+	default = 0
+
 class GoalType(Choice):
 	"""
 	Which Boss to defeat as goal
@@ -276,6 +281,7 @@ class DandaraOptions(PerGameCommonOptions):
 	# Every field here can appear in generated Dandara.yaml. If a new option affects runtime,
 	# also export it in __init__.py fill_slot_data and read it in APSlotSettings.
 	goal_type: GoalType
+	soul_checks: SoulChecks
 	death_link: DeathLink
 	ammo_mana_cost: AmmoManaCost
 	shop_cost: ShopCost

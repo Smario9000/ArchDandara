@@ -29,6 +29,7 @@ namespace ArchDandara.Patches
     {
         private static bool Prefix(MoneyDrop __instance)
         {
+            if (Souls.Intercept(__instance)) return false;
             PlayerController player = GameAccess.Player;
             if (object.ReferenceEquals(__instance, null) || object.ReferenceEquals(player, null))
                 return true;

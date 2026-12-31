@@ -32,6 +32,7 @@ namespace ArchDandara.Game
         public static void Initialize()
         {
             CheckedLocations.Clear();
+            Souls.Pending.Clear();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -46,6 +47,7 @@ namespace ArchDandara.Game
         public static void ReloadFromStorage()
         {
             CheckedLocations.Clear();
+            Souls.Pending.Clear();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -71,6 +73,7 @@ namespace ArchDandara.Game
             CurrentGameSaveName = saveName;
             HasActiveGameSave = true;
             CheckedLocations.Clear();
+            Souls.Pending.Clear();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -97,6 +100,7 @@ namespace ArchDandara.Game
             CurrentGameSaveName = saveName;
             HasActiveGameSave = true;
             CheckedLocations.Clear();
+            Souls.Pending.Clear();
             ShopPermits.Clear();
             ShopBoughtCounts.Clear();
             ReceivedItemCounts.Clear();
@@ -283,6 +287,13 @@ namespace ArchDandara.Game
             for (int i = 0; i < lines.Length; i++)
             {
                 string line = lines[i].Trim();
+                if (line.StartsWith("soul_pending="))
+                {
+                    long pendingId;
+                    if (long.TryParse(line.Substring(13), out pendingId) && Souls.Valid(pendingId))
+                        Souls.Pending.Add(pendingId);
+                    continue;
+                }
                 if (line.Length == 0 || line.StartsWith("#"))
                     continue;
 
@@ -376,7 +387,7 @@ namespace ArchDandara.Game
             if (!Directory.Exists(storageFolder))
                 Directory.CreateDirectory(storageFolder);
 
-            string[] lines = new string[CheckedLocations.Count + ShopPermits.Count + ShopBoughtCounts.Count +
+            string[] lines = new string[Souls.Pending.Count + CheckedLocations.Count + ShopPermits.Count + ShopBoughtCounts.Count +
                                         ReceivedItemCounts.Count + 5];
             int index = 0;
             lines[index] = "# ArchDandara AP state";
@@ -389,6 +400,7 @@ namespace ArchDandara.Game
             index++;
             lines[index] = "ammo_hud_bootstrap=" + (AmmoHudBootstrapped ? "1" : "0");
             index++;
+            foreach (long id in Souls.Pending) lines[index++] = "soul_pending=" + id;
             foreach (long locationId in CheckedLocations)
             {
                 lines[index] = locationId.ToString();
