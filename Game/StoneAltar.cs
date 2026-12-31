@@ -87,8 +87,7 @@ namespace ArchDandara.Game
                 lastChecked = null;
                 return;
             }
-            // A saved cutscene may have removed the interaction object entirely.
-            if (Input.GetKeyDown(KeyCode.F6)) Interact();
+            if (SessionHooks.AltarRequested()) Interact();
             if (lastChecked.HasValue && Time.unscaledTime < nextPoll) return;
             nextPoll = Time.unscaledTime + 0.25f;
             bool? state = ServerChecked();

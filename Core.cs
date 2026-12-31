@@ -13,7 +13,7 @@ using UnityEngine;
 
 [assembly: MelonInfo(typeof(ArchDandara.Core),
     "Dandara Randomizer",
-    "0.1.1-013-hotfix.6",
+    "1.1.14",
     "Smores9000")]
 [assembly: MelonGame(
     "Long Hat House",
@@ -55,6 +55,7 @@ namespace ArchDandara
         {
             EnableBackgroundUpdate();
             EndingMenu.Update();
+            SessionHooks.Update();
             if (!EndingMenu.Active) HandleKeybinds();
             // Frame polling only advances lightweight state machines. Network login and other
             // expensive work is done on background threads or in queued services.
@@ -75,6 +76,7 @@ namespace ArchDandara
         public override void OnGUI()
         {
             EndingMenu.Draw();
+            SessionHooks.Draw();
         }
 
         public override void OnApplicationQuit()
@@ -85,12 +87,6 @@ namespace ArchDandara
 
         private static void HandleKeybinds()
         {
-            if (Input.GetKeyDown(KeyCode.F7))
-            {
-                EndingRecovery.FromSave();
-                return;
-            }
-
             if (Input.GetKeyDown(KeyCode.F1))
             {
                 if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift))
@@ -131,7 +127,7 @@ namespace ArchDandara
 
         private static void PrintKeybinds()
         {
-            MLLog.Msg("[Keybinds] F1 reload AP config | F2 print config | F3 connect | F4 reconnect | F5 disconnect | F7 report saved ending");
+            MLLog.Msg("[Keybinds] F1 reload AP config | F2 print config | F3 connect | F4 reconnect | F5 disconnect");
         }
 
         private static void EnableBackgroundUpdate()
