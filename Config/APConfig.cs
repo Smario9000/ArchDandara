@@ -163,7 +163,7 @@ namespace ArchDandara.Config
                 if (line.StartsWith("#"))
                     continue;
 
-                string[] split = line.Split('=');
+                string[] split = line.Split(new[] { '=' });
 
                 if (split.Length < 2)
                     continue;

@@ -68,7 +68,7 @@ namespace ArchDandara.Archipelago
                 if (string.IsNullOrEmpty(line) || line.StartsWith("#"))
                     continue;
 
-                string[] parts = line.Split('|');
+                string[] parts = line.Split(new[] { '|' });
                 if (parts.Length < 3)
                     continue;
 
