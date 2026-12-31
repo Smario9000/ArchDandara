@@ -13,7 +13,7 @@ using UnityEngine;
 
 [assembly: MelonInfo(typeof(ArchDandara.Core),
     "Dandara Randomizer",
-    "0.1.1-013-hotfix.2",
+    "0.1.1-013-hotfix.3",
     "Smores9000")]
 [assembly: MelonGame(
     "Long Hat House",
@@ -62,7 +62,8 @@ namespace ArchDandara
             APItemReceiver.ProcessQueue();
             HudRefreshService.Update();
             SpecialNpcService.Update();
-            CribAltar.Update();
+            StoneAltar.Crib.Update();
+            StoneAltar.Dreams.Update();
             WorldObjectGrantService.Update();
             ShopSaltBalanceService.Update();
             AmmoCostService.Update();

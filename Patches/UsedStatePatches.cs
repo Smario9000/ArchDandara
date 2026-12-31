@@ -34,9 +34,10 @@ namespace ArchDandara.Patches
             if (__instance == null || __instance is WeaponAltar)
                 return;
 
-            if (CribAltar.Matches(__instance))
+            StoneAltar altar = StoneAltar.ForTarget(__instance);
+            if (altar != null)
             {
-                __result = CribAltar.Used();
+                __result = altar.Used();
                 return;
             }
 

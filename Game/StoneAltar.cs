@@ -4,22 +4,49 @@ using UnityEngine;
 
 namespace ArchDandara.Game
 {
-    internal static class CribAltar
+    internal sealed class StoneAltar
     {
-        private const long Id = 40;
-        private const string Scene = "A3_CribOfIntention";
-        private static bool? lastChecked;
-        private static float nextPoll;
+        internal static readonly StoneAltar Crib = new StoneAltar(40, "A3_CribOfIntention",
+            StoryEvent.PU_Stone_Intention, "Crib of Intention (4 Altar)");
+        internal static readonly StoneAltar Dreams = new StoneAltar(53, "A4_DreamStone",
+            StoryEvent.PU_Stone_Dreams, "Dream Lands (5 Altar)");
 
-        internal static bool Matches(PowerupInteractable target)
+        private readonly long Id;
+        private readonly string Scene;
+        private readonly StoryEvent reward;
+        private readonly string location;
+
+        private StoneAltar(long id, string scene, StoryEvent reward, string location)
         {
-            return GameAccess.CurrentScene == Scene && !(target is WeaponAltar) &&
-                LocationName.TryGetPowerupInteractableStoryEvent(target) == StoryEvent.PU_Stone_Intention;
+            Id = id;
+            Scene = scene;
+            this.reward = reward;
+            this.location = location;
+        }
+
+        private bool InScene(string scene)
+        {
+            return string.Equals(scene, Scene, System.StringComparison.OrdinalIgnoreCase);
+        }
+
+        internal static StoneAltar ForTarget(PowerupInteractable target)
+        {
+            if (Crib.Matches(target)) return Crib;
+            return Dreams.Matches(target) ? Dreams : null;
+        }
+
+        private bool? lastChecked;
+        private float nextPoll;
+
+        internal bool Matches(PowerupInteractable target)
+        {
+            return InScene(GameAccess.CurrentScene) && !(target is WeaponAltar) &&
+                LocationName.TryGetPowerupInteractableStoryEvent(target) == reward;
         }
 
         // An old local mark can outlive a failed connection. Only override it for
-        // this one location when the live slot explicitly reports it missing.
-        private static bool? ServerChecked()
+        // this location when the live slot explicitly reports it missing.
+        private bool? ServerChecked()
         {
             var session = APClient.Session;
             if (!APClient.Connected || session == null || session.Locations == null)
@@ -32,26 +59,26 @@ namespace ArchDandara.Game
             return null;
         }
 
-        internal static bool Used()
+        internal bool Used()
         {
             return ServerChecked() ?? SaveSync.HasCheckedLocation(Id);
         }
 
-        internal static void Interact()
+        internal void Interact()
         {
-            if (GameAccess.CurrentScene != Scene || !GameAccess.IsReadyForApItemGrants ||
+            if (!InScene(GameAccess.CurrentScene) || !GameAccess.IsReadyForApItemGrants ||
                 GrantContext.IsArchipelagoGrant || ServerChecked() != false) return;
             bool sent = SaveSync.HasCheckedLocation(Id)
                 ? APClient.SendLocation(Id)
-                : APLocationSender.TrySend(Id, "Crib of Intention (4 Altar)");
+                : APLocationSender.TrySend(Id, location);
             lastChecked = null;
-            MLLog.Msg("[CribAltar] location=40 sent=" + sent);
+            MLLog.Msg("[StoneAltar] location=" + Id + " sent=" + sent);
         }
 
-        internal static void Update()
+        internal void Update()
         {
             if (!APClient.Connected || !SaveSync.IsGameSaveActive ||
-                GameAccess.CurrentScene != Scene || !GameAccess.IsReadyForApItemGrants)
+                !InScene(GameAccess.CurrentScene) || !GameAccess.IsReadyForApItemGrants)
             {
                 lastChecked = null;
                 return;
@@ -65,10 +92,10 @@ namespace ArchDandara.Game
             bool used = state.Value;
             if (lastChecked == used) return;
             lastChecked = used;
-            MLLog.Msg("[CribAltar] location=40 used=" + used);
+            MLLog.Msg("[StoneAltar] location=" + Id + " used=" + used);
             foreach (PowerupInteractable target in Resources.FindObjectsOfTypeAll(typeof(PowerupInteractable)))
             {
-                if (target == null || target.gameObject.scene.name != Scene || !Matches(target)) continue;
+                if (target == null || !InScene(target.gameObject.scene.name) || !Matches(target)) continue;
                 if (!used)
                 {
                     target.gameObject.SetActive(true);

@@ -69,9 +69,10 @@ namespace ArchDandara.Patches
                 return false;
             }
 
-            if (CribAltar.Matches(__instance))
+            StoneAltar altar = StoneAltar.ForTarget(__instance);
+            if (altar != null)
             {
-                CribAltar.Interact();
+                altar.Interact();
                 return false;
             }
 

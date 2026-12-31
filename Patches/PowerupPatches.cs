@@ -69,7 +69,11 @@ namespace ArchDandara.Patches
             // Only handle the original reward here. AP grants pass through above.
             if (methodName == "TryUnlock" && rewardName == "Stone of Intention")
             {
-                CribAltar.Interact();
+                StoneAltar.Crib.Interact();
+            }
+            else if (methodName == "TryUnlock" && rewardName == "Pearl of Dreams")
+            {
+                StoneAltar.Dreams.Interact();
             }
 
             MLLog.Msg("[Patch][Powerup] Blocked vanilla unlock: " + methodName + " | " + rewardName + " | " +
