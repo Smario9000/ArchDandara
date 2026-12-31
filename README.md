@@ -137,3 +137,7 @@ When a new tracker release is published, update `versions.json` with the new pac
 ## Soul checks
 
 The Settings icon turns from gray to color when your slot enables shuffled souls. The map then shows the 17 additional locations.
+
+## Camp checks
+
+The camp setting turns from gray to color for shuffled camps. Camp squares track discoveries. Receiving a destination keeps its check open until you visit.

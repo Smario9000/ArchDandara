@@ -1,6 +1,15 @@
 {
     "versions": [
         {
+            "package_version": "0.0.27",
+            "download_url": "https://raw.githubusercontent.com/Smario9000/ArchDandara/ab00ebcc644b9385ada9da884c74c21214622697/DandaraAPTracker-0.0.27.zip",
+            "sha256": "20b9849a0d98e112b74f22665fe5039ca18328cb46162ff400cb5f5084582971",
+            "changelog": [
+                "Added a camp setting and 17 conditional camp locations.",
+                "Track discovery separately from received camp unlocks."
+            ]
+        },
+        {
             "package_version": "0.0.26",
             "download_url": "https://raw.githubusercontent.com/Smario9000/ArchDandara/c2daf504ce7c6e358e6ab11197e6b185d9464c2c/DandaraAPTracker-0.0.26.zip",
             "sha256": "7a58a0831bc36ba8bc2585981e67539755117677a2b71f68a9c88db45b0236e7",

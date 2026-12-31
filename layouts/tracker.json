@@ -167,7 +167,8 @@
                   "setting_goal",
                   "setting_ammo_mana_cost",
                   "setting_shop_cost",
-                  "setting_souls"
+                  "setting_souls",
+                  "setting_camps"
                 ]
               ]
             }

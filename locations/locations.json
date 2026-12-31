@@ -464,6 +464,32 @@
             "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
+      },
+      {
+        "name": "Camp - The Village Center",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 370,
+            "y": 586,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "The Village Center (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -579,6 +605,32 @@
             "access_rules": [],
             "chest_unopened_img": "images/items/Soul.png",
             "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Village Outskirts",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 539,
+            "y": 446,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Village Outskirts (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
           }
         ]
       }
@@ -978,6 +1030,58 @@
             "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
+      },
+      {
+        "name": "Camp - Writer Approach",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1240,
+            "y": 204,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Writer Approach (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Desert Camp",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 848,
+            "y": 116,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Desert Camp (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -1124,6 +1228,32 @@
             "access_rules": [],
             "chest_unopened_img": "images/items/Soul.png",
             "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Creation Meadow",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 172,
+            "y": 730,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Creation Meadow (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
           }
         ]
       }
@@ -1324,6 +1454,84 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Camp - The Breach in the Wall",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1017,
+            "y": 720,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "The Breach in the Wall (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Guardhouse",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1024,
+            "y": 688,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Guardhouse (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Eldarian Gates",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1144,
+            "y": 550,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Eldarian Gates (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -1352,6 +1560,32 @@
               "displaced_presence",
               "stone_creation"
             ]
+          }
+        ]
+      },
+      {
+        "name": "Camp - Capital Outskirts",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 936,
+            "y": 430,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Capital Outskirts (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
           }
         ]
       }
@@ -1861,6 +2095,32 @@
             "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
+      },
+      {
+        "name": "Camp - Reasoning Lock",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1494,
+            "y": 518,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Reasoning Lock (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -1986,6 +2246,32 @@
               "displaced_presence,stone_intention",
               "stone_creation,stone_intention"
             ]
+          }
+        ]
+      },
+      {
+        "name": "Camp - Dream Lands",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 646,
+            "y": 251,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Dream Lands (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
           }
         ]
       }
@@ -2373,6 +2659,32 @@
             "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
+      },
+      {
+        "name": "Camp - The Golden Breach",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 1026,
+            "y": 765,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "The Golden Breach (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -2524,6 +2836,32 @@
             "access_rules": [],
             "chest_unopened_img": "images/items/Soul.png",
             "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Ticket Office",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 1418,
+            "y": 501,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Ticket Office (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
           }
         ]
       }
@@ -2827,6 +3165,32 @@
             "chest_opened_img": "images/items/SoulOff.png"
           }
         ]
+      },
+      {
+        "name": "Camp - The Masquerade Welcome",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 480,
+            "y": 277,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "The Masquerade Welcome (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -3113,6 +3477,32 @@
             "access_rules": [],
             "chest_unopened_img": "images/items/Soul.png",
             "chest_opened_img": "images/items/SoulOff.png"
+          }
+        ]
+      },
+      {
+        "name": "Camp - Ateles' Study",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 436,
+            "y": 716,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Ateles' Study (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
           }
         ]
       }
@@ -4461,6 +4851,32 @@
             "chest_opened_img": "images/items/1.png"
           }
         ]
+      },
+      {
+        "name": "Camp - Passage of The Exiled",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 1142,
+            "y": 229,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Passage of The Exiled (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
+        ]
       }
     ]
   },
@@ -4494,6 +4910,37 @@
         ],
         "visibility_rules": [
           "setting_goal_true_ending"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hidden Bridge",
+    "children": [
+      {
+        "name": "Camp - Hidden Bridge",
+        "visibility_rules": [
+          "camps_enabled"
+        ],
+        "map_locations": [
+          {
+            "map": "fear_world",
+            "x": 751,
+            "y": 456,
+            "size": 16,
+            "shape": "square"
+          }
+        ],
+        "sections": [
+          {
+            "name": "Hidden Bridge (Camp)",
+            "short_name": "Camp",
+            "item_count": 1,
+            "access_rules": [],
+            "chest_unopened_img": "images/items/Camp_0.png",
+            "chest_opened_img": "images/items/Camp_0.png",
+            "chest_opened_img_mods": "@disabled"
+          }
         ]
       }
     ]

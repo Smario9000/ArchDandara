@@ -889,5 +889,144 @@
     "codes": "soul_182",
     "img": "images/items/Soul.png",
     "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp Checks",
+    "type": "progressive",
+    "codes": "setting_camps",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Camp Checks - Vanilla",
+        "codes": "setting_camps",
+        "img": "images/items/Camp_0.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Camp Checks - Shuffled",
+        "codes": "setting_camps,camps_enabled",
+        "img": "images/items/Camp_0.png"
+      }
+    ]
+  },
+  {
+    "name": "Camp - The Village Center",
+    "type": "toggle",
+    "codes": "camp_183",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Creation Meadow",
+    "type": "toggle",
+    "codes": "camp_184",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Dream Lands",
+    "type": "toggle",
+    "codes": "camp_185",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Village Outskirts",
+    "type": "toggle",
+    "codes": "camp_186",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Writer Approach",
+    "type": "toggle",
+    "codes": "camp_187",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Desert Camp",
+    "type": "toggle",
+    "codes": "camp_188",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Reasoning Lock",
+    "type": "toggle",
+    "codes": "camp_189",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - The Breach in the Wall",
+    "type": "toggle",
+    "codes": "camp_190",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Guardhouse",
+    "type": "toggle",
+    "codes": "camp_191",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Eldarian Gates",
+    "type": "toggle",
+    "codes": "camp_192",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Capital Outskirts",
+    "type": "toggle",
+    "codes": "camp_193",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - The Golden Breach",
+    "type": "toggle",
+    "codes": "camp_194",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Hidden Bridge",
+    "type": "toggle",
+    "codes": "camp_195",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - The Masquerade Welcome",
+    "type": "toggle",
+    "codes": "camp_196",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Ateles' Study",
+    "type": "toggle",
+    "codes": "camp_197",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Ticket Office",
+    "type": "toggle",
+    "codes": "camp_198",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
+  },
+  {
+    "name": "Camp - Passage of The Exiled",
+    "type": "toggle",
+    "codes": "camp_199",
+    "img": "images/items/Camp_0.png",
+    "disabled_img_mods": "@disabled"
   }
 ]
