@@ -6,6 +6,7 @@
  */
 
 using System;
+using ArchDandara.Archipelago;
 using ArchDandara.Game;
 using HarmonyLib;
 
@@ -64,6 +65,25 @@ namespace ArchDandara.Patches
                 return true;
 
             string rewardName = GetRewardName(powerup);
+            // The Crib's scripted reward can reach TryUnlock with an empty ID.
+            // Only handle the original reward here. AP grants pass through above.
+            if (methodName == "TryUnlock" && rewardName == "Stone of Intention")
+            {
+                string scene = GameAccess.CurrentScene;
+                string room = GameAccess.CurrentRoomName;
+                if (scene == "A3_CribOfIntention" || room == "Crib of Intention")
+                {
+                    const long altarId = 40;
+                    bool sent = APLocationSender.TrySend(altarId, "Crib of Intention (4 Altar)");
+                    MLLog.Msg("[Patch][Powerup] Crib altar location=40 | sent=" + sent +
+                              " | checked=" + SaveSync.HasCheckedLocation(altarId));
+                    return false;
+                }
+
+                MLLog.Msg("[Patch][Powerup] Stone of Intention outside Crib | scene=" + scene +
+                          " | room=" + room);
+            }
+
             MLLog.Msg("[Patch][Powerup] Blocked vanilla unlock: " + methodName + " | " + rewardName + " | " +
                             uniqueId);
 
